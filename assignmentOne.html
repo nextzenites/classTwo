@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        section,
+        article,
+        aside,
+        footer {
+            padding: 20px;
+        }
+
+        img {
+            width: 150px;
+            border-radius: 0%;
+        }
+
+        ul {
+            list-style-type: square;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid gray;
+            padding: 8px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background-color: white;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        form input[type="submit"] {
+            background-color: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        form input[type="submit"]:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>John Doe</h1>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="https://placehold.co/600x400" alt="My Photo">
+            <p>Hello! I'm <b>John Doe</b>, a passionate <i>web developer</i> learning HTML, CSS, and JavaScript. I enjoy
+                creating beautiful and user-friendly websites. <u>This is my first portfolio!</u></p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript (basic)</li>
+                <li>Teamwork & Communication</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <table>
+                <tr>
+                    <th>Project Name</th>
+                    <th>Description</th>
+                    <th>Link</th>
+                </tr>
+                <tr>
+                    <td>Portfolio</td>
+                    <td>A simple personal website</td>
+                    <td><a href="#">View</a></td>
+                </tr>
+                <tr>
+                    <td>To-Do App</td>
+                    <td>Task manager using JS</td>
+                    <td><a href="#">View</a></td>
+                </tr>
+            </table>
+        </section>
+
+        <aside>
+            <h3>Note:</h3>
+            <p><mark>This site is a practice project.</mark> Made with 💙 using just HTML.</p>
+        </aside>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+
+                <input type="submit" value="Send Message">
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 John Doe | Connect on
+                <a href="https://github.com" target="_blank" style="color:lightblue;">GitHub</a>
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

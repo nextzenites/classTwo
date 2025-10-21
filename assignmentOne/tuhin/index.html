@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="projectOne.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 0;
+        }
+
+        .top {
+            text-align: center;
+        }
+
+        img {
+            height: 400px;
+            width: 400px;
+        }
+
+        nav {
+            background: rgb(205, 195, 195);
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: rgb(53, 49, 49);
+            text-decoration: none;
+            margin: 50px;
+            padding-top: 20px;
+        }
+
+        nav a:hover {
+
+            text-decoration: u;
+
+        }
+
+
+
+
+
+
+
+        #Skil ol {
+            padding-left: 20px;
+        }
+
+
+        table {
+            width: 100%;
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 2px solid black;
+            padding: 8px;
+        }
+
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-top: 10px;
+        }
+
+        input,
+        textarea {
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid black;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px;
+            background: rgb(54, 50, 50);
+            color: white;
+            border: 2px solid orangered;
+        }
+
+        footer {
+            background: #878383;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            margin-top: 30px;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <h1 style="text-align: center; color: rgb(104, 103, 100);">My Weside</h1>
+    <nav>
+        <ul>
+            <a href="#About">About</a>
+            <a href="#Skil">Skil</a>
+            <a href="#projects">Projects</a>
+            <a href="#Contact">Contact</a>
+        </ul>
+    </nav>
+    <section id="About">
+        <h1 class="one">Abid Hasan Tuhin</h1>
+        <div>
+            <img src="https://tse1.mm.bing.net/th/id/OIP.UJzUCa6I3queTTDNTWPPagHaGZ?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3 "
+                alt="img">
+        </div>
+        <p>Hello! I'm <strong>Abid Hasan Tuhin</strong>, a passionate <em>web developer</em> learning HTML, CSS, and
+            JavaScript.
+            I enjoy creating beautiful and user-friendly websites.
+            <a href="#">This is my first portfolio!</a>
+
+    </section>
+
+    <section id="Skil">
+        <h1>Skil</h1>
+        <ol type="I">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript (basic)</li>
+            <li>Teamwork & Communication</li>
+        </ol>
+    </section>
+    <br>
+
+    <section id="projects">
+        <h1>My projects</h1>
+        <table>
+
+            <tr>
+                <th>project Name</th>
+                <th>Description</th>
+                <th>link</th>
+            </tr>
+
+            <tr>
+                <td>Portfolio</td>
+                <td>A simple personal website</td>
+                <td><a href="#">View</a></td>
+            </tr>
+            <tr>
+                <td>To-Do App</td>
+                <td>Task manager using JS</td>
+                <td><a href="#">View</a></td>
+
+            </tr>
+
+        </table>
+        <p> <mark>Note</mark> This site is a practice project. Made with 💙 using just HTML.</p>
+    </section>
+    <br>
+    <section id="Contact">
+        <h2>Contact Me</h2>
+        <form>
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required><br> <br>
+
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" placeholder="Enter your email" required> <br> <br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" rows="5" placeholder="Write your message..." required></textarea> <br>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <footer>
+        <p>© 2025 Abid Hasan Tuhin| Connect on <a href="https://github.com/">GitHub</a></p>
+    </footer>
+</body>
+
+</html>
